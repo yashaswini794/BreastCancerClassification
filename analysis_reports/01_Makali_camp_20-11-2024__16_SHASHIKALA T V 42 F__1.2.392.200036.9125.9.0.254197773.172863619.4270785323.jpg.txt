@@ -1,0 +1,26 @@
+Image: d:/fyp/01_Radiological_Images\01_Makali_camp_20-11-2024\16_SHASHIKALA T V 42 F\1.2.392.200036.9125.9.0.254197773.172863619.4270785323.jpg
+
+PRIMARY CLASSIFICATION: BENIGN
+
+CONFIDENCE SCORE: 70%
+
+BI-RADS CATEGORY: 2
+
+IMAGE QUALITY: Good
+
+KEY FINDINGS:
+1. 7 small bright foci (possible coarse calcifications) (location: around pixel (432,556) in resized image)
+
+ANALYSIS REASONING:
+The algorithm used breast masking, bright-spot detection, and region morphology heuristics to evaluate masses and calcifications.
+
+DIFFERENTIAL CONSIDERATIONS:
+Benign calcifications, fat necrosis, postoperative scarring; malignant features favored if clustered fine calcifications or highly irregular/spiculated masses are present.
+
+CLINICAL RECOMMENDATION:
+- Short-interval follow-up (3-6 months) or diagnostic ultrasound recommended
+
+LIMITATIONS & CAVEATS:
+Automated heuristic analysis only; image resizing and lack of clinical priors reduce reliability. Radiologist confirmation required.
+
+RADIOLOGIST REVIEW REQUIRED: NO

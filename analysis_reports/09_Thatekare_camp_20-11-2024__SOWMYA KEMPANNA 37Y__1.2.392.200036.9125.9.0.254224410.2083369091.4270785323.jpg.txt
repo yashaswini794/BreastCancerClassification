@@ -1,0 +1,37 @@
+Image: d:/fyp/01_Radiological_Images\09_Thatekare_camp_20-11-2024\SOWMYA KEMPANNA 37Y\1.2.392.200036.9125.9.0.254224410.2083369091.4270785323.jpg
+
+PRIMARY CLASSIFICATION: MALIGNANT
+
+CONFIDENCE SCORE: 85%
+
+BI-RADS CATEGORY: 5
+
+IMAGE QUALITY: Good
+
+KEY FINDINGS:
+1. Mass-like region area ~23030 px (irregular/spiculated-like) (location: around pixel (631,444) in resized image)
+2. Mass-like region area ~889 px (rounded/well-circumscribed) (location: around pixel (631,444) in resized image)
+3. Mass-like region area ~5002 px (irregular/spiculated-like) (location: around pixel (631,444) in resized image)
+4. Mass-like region area ~325 px (rounded/well-circumscribed) (location: around pixel (631,444) in resized image)
+5. Mass-like region area ~423 px (rounded/well-circumscribed) (location: around pixel (631,444) in resized image)
+6. Mass-like region area ~261 px (rounded/well-circumscribed) (location: around pixel (631,444) in resized image)
+7. Mass-like region area ~799 px (rounded/well-circumscribed) (location: around pixel (631,444) in resized image)
+8. Mass-like region area ~437 px (rounded/well-circumscribed) (location: around pixel (631,444) in resized image)
+9. Mass-like region area ~234 px (rounded/well-circumscribed) (location: around pixel (631,444) in resized image)
+10. Mass-like region area ~639 px (irregular/spiculated-like) (location: around pixel (631,444) in resized image)
+
+ANALYSIS REASONING:
+The algorithm used breast masking, bright-spot detection, and region morphology heuristics to evaluate masses and calcifications.
+
+DIFFERENTIAL CONSIDERATIONS:
+Benign calcifications, fat necrosis, postoperative scarring; malignant features favored if clustered fine calcifications or highly irregular/spiculated masses are present.
+
+CLINICAL RECOMMENDATION:
+- Urgent radiologist/clinician consultation
+- Diagnostic ultrasound recommended
+- Biopsy consideration
+
+LIMITATIONS & CAVEATS:
+Automated heuristic analysis only; image resizing and lack of clinical priors reduce reliability. Radiologist confirmation required.
+
+RADIOLOGIST REVIEW REQUIRED: YES

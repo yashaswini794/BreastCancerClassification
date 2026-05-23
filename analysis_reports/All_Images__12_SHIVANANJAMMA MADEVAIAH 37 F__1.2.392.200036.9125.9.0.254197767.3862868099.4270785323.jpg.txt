@@ -1,0 +1,54 @@
+Image: d:/fyp/01_Radiological_Images\All_Images\12_SHIVANANJAMMA MADEVAIAH 37 F\1.2.392.200036.9125.9.0.254197767.3862868099.4270785323.jpg
+
+PRIMARY CLASSIFICATION: MALIGNANT
+
+CONFIDENCE SCORE: 85%
+
+BI-RADS CATEGORY: 5
+
+IMAGE QUALITY: Good
+
+KEY FINDINGS:
+1. Clustered fine high-density foci (probable microcalcifications) (location: around pixel (640,543) in resized image)
+2. Mass-like region area ~13957 px (irregular/spiculated-like) (location: around pixel (640,543) in resized image)
+3. Mass-like region area ~250 px (rounded/well-circumscribed) (location: around pixel (640,543) in resized image)
+4. Mass-like region area ~543 px (rounded/well-circumscribed) (location: around pixel (640,543) in resized image)
+5. Mass-like region area ~345 px (rounded/well-circumscribed) (location: around pixel (640,543) in resized image)
+6. Mass-like region area ~677 px (rounded/well-circumscribed) (location: around pixel (640,543) in resized image)
+7. Mass-like region area ~600 px (irregular/spiculated-like) (location: around pixel (640,543) in resized image)
+8. Mass-like region area ~373 px (rounded/well-circumscribed) (location: around pixel (640,543) in resized image)
+9. Mass-like region area ~225 px (rounded/well-circumscribed) (location: around pixel (640,543) in resized image)
+10. Mass-like region area ~430 px (irregular/spiculated-like) (location: around pixel (640,543) in resized image)
+11. Mass-like region area ~339 px (rounded/well-circumscribed) (location: around pixel (640,543) in resized image)
+12. Mass-like region area ~320 px (rounded/well-circumscribed) (location: around pixel (640,543) in resized image)
+13. Mass-like region area ~1801 px (irregular/spiculated-like) (location: around pixel (640,543) in resized image)
+14. Mass-like region area ~6829 px (irregular/spiculated-like) (location: around pixel (640,543) in resized image)
+15. Mass-like region area ~406 px (rounded/well-circumscribed) (location: around pixel (640,543) in resized image)
+16. Mass-like region area ~331 px (rounded/well-circumscribed) (location: around pixel (640,543) in resized image)
+17. Mass-like region area ~237 px (rounded/well-circumscribed) (location: around pixel (640,543) in resized image)
+18. Mass-like region area ~392 px (rounded/well-circumscribed) (location: around pixel (640,543) in resized image)
+19. Mass-like region area ~202 px (rounded/well-circumscribed) (location: around pixel (640,543) in resized image)
+20. Mass-like region area ~460 px (irregular/spiculated-like) (location: around pixel (640,543) in resized image)
+21. Mass-like region area ~489 px (rounded/well-circumscribed) (location: around pixel (640,543) in resized image)
+22. Mass-like region area ~254 px (rounded/well-circumscribed) (location: around pixel (640,543) in resized image)
+23. Mass-like region area ~257 px (rounded/well-circumscribed) (location: around pixel (640,543) in resized image)
+24. Mass-like region area ~821 px (irregular/spiculated-like) (location: around pixel (640,543) in resized image)
+25. Mass-like region area ~299 px (rounded/well-circumscribed) (location: around pixel (640,543) in resized image)
+26. Mass-like region area ~206 px (rounded/well-circumscribed) (location: around pixel (640,543) in resized image)
+27. Mass-like region area ~288 px (rounded/well-circumscribed) (location: around pixel (640,543) in resized image)
+
+ANALYSIS REASONING:
+The algorithm used breast masking, bright-spot detection, and region morphology heuristics to evaluate masses and calcifications.
+
+DIFFERENTIAL CONSIDERATIONS:
+Benign calcifications, fat necrosis, postoperative scarring; malignant features favored if clustered fine calcifications or highly irregular/spiculated masses are present.
+
+CLINICAL RECOMMENDATION:
+- Urgent radiologist/clinician consultation
+- Diagnostic ultrasound recommended
+- Biopsy consideration
+
+LIMITATIONS & CAVEATS:
+Automated heuristic analysis only; image resizing and lack of clinical priors reduce reliability. Radiologist confirmation required.
+
+RADIOLOGIST REVIEW REQUIRED: YES

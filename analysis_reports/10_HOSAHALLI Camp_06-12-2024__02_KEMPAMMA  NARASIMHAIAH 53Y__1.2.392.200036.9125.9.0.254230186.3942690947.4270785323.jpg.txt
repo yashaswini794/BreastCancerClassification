@@ -1,0 +1,34 @@
+Image: d:/fyp/01_Radiological_Images\10_HOSAHALLI Camp_06-12-2024\02_KEMPAMMA  NARASIMHAIAH 53Y\1.2.392.200036.9125.9.0.254230186.3942690947.4270785323.jpg
+
+PRIMARY CLASSIFICATION: MALIGNANT
+
+CONFIDENCE SCORE: 85%
+
+BI-RADS CATEGORY: 5
+
+IMAGE QUALITY: Good
+
+KEY FINDINGS:
+1. Clustered fine high-density foci (probable microcalcifications) (location: around pixel (685,441) in resized image)
+2. Mass-like region area ~7286 px (irregular/spiculated-like) (location: around pixel (685,441) in resized image)
+3. Mass-like region area ~210 px (rounded/well-circumscribed) (location: around pixel (685,441) in resized image)
+4. Mass-like region area ~621 px (rounded/well-circumscribed) (location: around pixel (685,441) in resized image)
+5. Mass-like region area ~238 px (rounded/well-circumscribed) (location: around pixel (685,441) in resized image)
+6. Mass-like region area ~365 px (rounded/well-circumscribed) (location: around pixel (685,441) in resized image)
+7. Mass-like region area ~473 px (irregular/spiculated-like) (location: around pixel (685,441) in resized image)
+
+ANALYSIS REASONING:
+The algorithm used breast masking, bright-spot detection, and region morphology heuristics to evaluate masses and calcifications.
+
+DIFFERENTIAL CONSIDERATIONS:
+Benign calcifications, fat necrosis, postoperative scarring; malignant features favored if clustered fine calcifications or highly irregular/spiculated masses are present.
+
+CLINICAL RECOMMENDATION:
+- Urgent radiologist/clinician consultation
+- Diagnostic ultrasound recommended
+- Biopsy consideration
+
+LIMITATIONS & CAVEATS:
+Automated heuristic analysis only; image resizing and lack of clinical priors reduce reliability. Radiologist confirmation required.
+
+RADIOLOGIST REVIEW REQUIRED: YES

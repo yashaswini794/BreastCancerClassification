@@ -1,0 +1,36 @@
+Image: d:/fyp/01_Radiological_Images\02_JODUGATTE CAMP_12-09-2024\CHANDRAKALA NAGARAJU 39 F\1.2.392.200036.9125.9.0.254200816.1298313347.4270785323.jpg
+
+PRIMARY CLASSIFICATION: MALIGNANT
+
+CONFIDENCE SCORE: 85%
+
+BI-RADS CATEGORY: 5
+
+IMAGE QUALITY: Good
+
+KEY FINDINGS:
+1. Clustered fine high-density foci (probable microcalcifications) (location: around pixel (668,597) in resized image)
+2. Mass-like region area ~9419 px (irregular/spiculated-like) (location: around pixel (668,597) in resized image)
+3. Mass-like region area ~15247 px (irregular/spiculated-like) (location: around pixel (668,597) in resized image)
+4. Mass-like region area ~418 px (irregular/spiculated-like) (location: around pixel (668,597) in resized image)
+5. Mass-like region area ~324 px (rounded/well-circumscribed) (location: around pixel (668,597) in resized image)
+6. Mass-like region area ~611 px (irregular/spiculated-like) (location: around pixel (668,597) in resized image)
+7. Mass-like region area ~238 px (rounded/well-circumscribed) (location: around pixel (668,597) in resized image)
+8. Mass-like region area ~259 px (rounded/well-circumscribed) (location: around pixel (668,597) in resized image)
+9. Mass-like region area ~688 px (irregular/spiculated-like) (location: around pixel (668,597) in resized image)
+
+ANALYSIS REASONING:
+The algorithm used breast masking, bright-spot detection, and region morphology heuristics to evaluate masses and calcifications.
+
+DIFFERENTIAL CONSIDERATIONS:
+Benign calcifications, fat necrosis, postoperative scarring; malignant features favored if clustered fine calcifications or highly irregular/spiculated masses are present.
+
+CLINICAL RECOMMENDATION:
+- Urgent radiologist/clinician consultation
+- Diagnostic ultrasound recommended
+- Biopsy consideration
+
+LIMITATIONS & CAVEATS:
+Automated heuristic analysis only; image resizing and lack of clinical priors reduce reliability. Radiologist confirmation required.
+
+RADIOLOGIST REVIEW REQUIRED: YES

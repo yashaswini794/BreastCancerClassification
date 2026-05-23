@@ -1,0 +1,40 @@
+Image: d:/fyp/01_Radiological_Images\All_Images\26_KAMALA BAI BHEEMA 48Y\1.2.392.200036.9125.9.0.254219720.3833442435.4270785323.jpg
+
+PRIMARY CLASSIFICATION: MALIGNANT
+
+CONFIDENCE SCORE: 85%
+
+BI-RADS CATEGORY: 5
+
+IMAGE QUALITY: Good
+
+KEY FINDINGS:
+1. Mass-like region area ~3687 px (irregular/spiculated-like) (location: around pixel (109,469) in resized image)
+2. Mass-like region area ~5359 px (irregular/spiculated-like) (location: around pixel (109,469) in resized image)
+3. Mass-like region area ~205 px (rounded/well-circumscribed) (location: around pixel (109,469) in resized image)
+4. Mass-like region area ~725 px (irregular/spiculated-like) (location: around pixel (109,469) in resized image)
+5. Mass-like region area ~373 px (rounded/well-circumscribed) (location: around pixel (109,469) in resized image)
+6. Mass-like region area ~422 px (irregular/spiculated-like) (location: around pixel (109,469) in resized image)
+7. Mass-like region area ~675 px (irregular/spiculated-like) (location: around pixel (109,469) in resized image)
+8. Mass-like region area ~2109 px (irregular/spiculated-like) (location: around pixel (109,469) in resized image)
+9. Mass-like region area ~639 px (rounded/well-circumscribed) (location: around pixel (109,469) in resized image)
+10. Mass-like region area ~1243 px (rounded/well-circumscribed) (location: around pixel (109,469) in resized image)
+11. Mass-like region area ~393 px (rounded/well-circumscribed) (location: around pixel (109,469) in resized image)
+12. Mass-like region area ~906 px (irregular/spiculated-like) (location: around pixel (109,469) in resized image)
+13. Mass-like region area ~334 px (rounded/well-circumscribed) (location: around pixel (109,469) in resized image)
+
+ANALYSIS REASONING:
+The algorithm used breast masking, bright-spot detection, and region morphology heuristics to evaluate masses and calcifications.
+
+DIFFERENTIAL CONSIDERATIONS:
+Benign calcifications, fat necrosis, postoperative scarring; malignant features favored if clustered fine calcifications or highly irregular/spiculated masses are present.
+
+CLINICAL RECOMMENDATION:
+- Urgent radiologist/clinician consultation
+- Diagnostic ultrasound recommended
+- Biopsy consideration
+
+LIMITATIONS & CAVEATS:
+Automated heuristic analysis only; image resizing and lack of clinical priors reduce reliability. Radiologist confirmation required.
+
+RADIOLOGIST REVIEW REQUIRED: YES

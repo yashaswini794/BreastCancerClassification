@@ -1,0 +1,44 @@
+Image: d:/fyp/01_Radiological_Images\08_Kallanakuppa_06-11-2024\14_SUNANDAMMA BOLEGOWDA 42Y\1.2.392.200036.9125.9.0.254219695.4147622019.4270785323.jpg
+
+PRIMARY CLASSIFICATION: MALIGNANT
+
+CONFIDENCE SCORE: 85%
+
+BI-RADS CATEGORY: 5
+
+IMAGE QUALITY: Good
+
+KEY FINDINGS:
+1. Mass-like region area ~5244 px (irregular/spiculated-like) (location: around pixel (579,556) in resized image)
+2. Mass-like region area ~248 px (rounded/well-circumscribed) (location: around pixel (579,556) in resized image)
+3. Mass-like region area ~219 px (rounded/well-circumscribed) (location: around pixel (579,556) in resized image)
+4. Mass-like region area ~4524 px (irregular/spiculated-like) (location: around pixel (579,556) in resized image)
+5. Mass-like region area ~258 px (rounded/well-circumscribed) (location: around pixel (579,556) in resized image)
+6. Mass-like region area ~230 px (rounded/well-circumscribed) (location: around pixel (579,556) in resized image)
+7. Mass-like region area ~276 px (rounded/well-circumscribed) (location: around pixel (579,556) in resized image)
+8. Mass-like region area ~284 px (rounded/well-circumscribed) (location: around pixel (579,556) in resized image)
+9. Mass-like region area ~227 px (rounded/well-circumscribed) (location: around pixel (579,556) in resized image)
+10. Mass-like region area ~40258 px (irregular/spiculated-like) (location: around pixel (579,556) in resized image)
+11. Mass-like region area ~374 px (rounded/well-circumscribed) (location: around pixel (579,556) in resized image)
+12. Mass-like region area ~245 px (rounded/well-circumscribed) (location: around pixel (579,556) in resized image)
+13. Mass-like region area ~399 px (rounded/well-circumscribed) (location: around pixel (579,556) in resized image)
+14. Mass-like region area ~322 px (irregular/spiculated-like) (location: around pixel (579,556) in resized image)
+15. Mass-like region area ~212 px (rounded/well-circumscribed) (location: around pixel (579,556) in resized image)
+16. Mass-like region area ~212 px (rounded/well-circumscribed) (location: around pixel (579,556) in resized image)
+17. Mass-like region area ~534 px (irregular/spiculated-like) (location: around pixel (579,556) in resized image)
+
+ANALYSIS REASONING:
+The algorithm used breast masking, bright-spot detection, and region morphology heuristics to evaluate masses and calcifications.
+
+DIFFERENTIAL CONSIDERATIONS:
+Benign calcifications, fat necrosis, postoperative scarring; malignant features favored if clustered fine calcifications or highly irregular/spiculated masses are present.
+
+CLINICAL RECOMMENDATION:
+- Urgent radiologist/clinician consultation
+- Diagnostic ultrasound recommended
+- Biopsy consideration
+
+LIMITATIONS & CAVEATS:
+Automated heuristic analysis only; image resizing and lack of clinical priors reduce reliability. Radiologist confirmation required.
+
+RADIOLOGIST REVIEW REQUIRED: YES

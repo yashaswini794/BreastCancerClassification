@@ -1,0 +1,55 @@
+Image: d:/fyp/01_Radiological_Images\All_Images\SUDHARANI RAVINAIK 37 F\1.2.392.200036.9125.9.0.254206889.2960502915.4270785323.jpg
+
+PRIMARY CLASSIFICATION: MALIGNANT
+
+CONFIDENCE SCORE: 85%
+
+BI-RADS CATEGORY: 5
+
+IMAGE QUALITY: Good
+
+KEY FINDINGS:
+1. Mass-like region area ~5084 px (irregular/spiculated-like) (location: around pixel (618,555) in resized image)
+2. Mass-like region area ~252 px (rounded/well-circumscribed) (location: around pixel (618,555) in resized image)
+3. Mass-like region area ~637 px (rounded/well-circumscribed) (location: around pixel (618,555) in resized image)
+4. Mass-like region area ~442 px (rounded/well-circumscribed) (location: around pixel (618,555) in resized image)
+5. Mass-like region area ~744 px (rounded/well-circumscribed) (location: around pixel (618,555) in resized image)
+6. Mass-like region area ~350 px (rounded/well-circumscribed) (location: around pixel (618,555) in resized image)
+7. Mass-like region area ~292 px (rounded/well-circumscribed) (location: around pixel (618,555) in resized image)
+8. Mass-like region area ~7537 px (irregular/spiculated-like) (location: around pixel (618,555) in resized image)
+9. Mass-like region area ~227 px (rounded/well-circumscribed) (location: around pixel (618,555) in resized image)
+10. Mass-like region area ~342 px (rounded/well-circumscribed) (location: around pixel (618,555) in resized image)
+11. Mass-like region area ~200 px (rounded/well-circumscribed) (location: around pixel (618,555) in resized image)
+12. Mass-like region area ~3370 px (irregular/spiculated-like) (location: around pixel (618,555) in resized image)
+13. Mass-like region area ~461 px (rounded/well-circumscribed) (location: around pixel (618,555) in resized image)
+14. Mass-like region area ~576 px (irregular/spiculated-like) (location: around pixel (618,555) in resized image)
+15. Mass-like region area ~251 px (rounded/well-circumscribed) (location: around pixel (618,555) in resized image)
+16. Mass-like region area ~2571 px (irregular/spiculated-like) (location: around pixel (618,555) in resized image)
+17. Mass-like region area ~1188 px (rounded/well-circumscribed) (location: around pixel (618,555) in resized image)
+18. Mass-like region area ~832 px (rounded/well-circumscribed) (location: around pixel (618,555) in resized image)
+19. Mass-like region area ~285 px (rounded/well-circumscribed) (location: around pixel (618,555) in resized image)
+20. Mass-like region area ~230 px (rounded/well-circumscribed) (location: around pixel (618,555) in resized image)
+21. Mass-like region area ~402 px (rounded/well-circumscribed) (location: around pixel (618,555) in resized image)
+22. Mass-like region area ~2005 px (irregular/spiculated-like) (location: around pixel (618,555) in resized image)
+23. Mass-like region area ~3229 px (irregular/spiculated-like) (location: around pixel (618,555) in resized image)
+24. Mass-like region area ~432 px (irregular/spiculated-like) (location: around pixel (618,555) in resized image)
+25. Mass-like region area ~412 px (rounded/well-circumscribed) (location: around pixel (618,555) in resized image)
+26. Mass-like region area ~1140 px (irregular/spiculated-like) (location: around pixel (618,555) in resized image)
+27. Mass-like region area ~567 px (rounded/well-circumscribed) (location: around pixel (618,555) in resized image)
+28. Mass-like region area ~441 px (rounded/well-circumscribed) (location: around pixel (618,555) in resized image)
+
+ANALYSIS REASONING:
+The algorithm used breast masking, bright-spot detection, and region morphology heuristics to evaluate masses and calcifications.
+
+DIFFERENTIAL CONSIDERATIONS:
+Benign calcifications, fat necrosis, postoperative scarring; malignant features favored if clustered fine calcifications or highly irregular/spiculated masses are present.
+
+CLINICAL RECOMMENDATION:
+- Urgent radiologist/clinician consultation
+- Diagnostic ultrasound recommended
+- Biopsy consideration
+
+LIMITATIONS & CAVEATS:
+Automated heuristic analysis only; image resizing and lack of clinical priors reduce reliability. Radiologist confirmation required.
+
+RADIOLOGIST REVIEW REQUIRED: YES

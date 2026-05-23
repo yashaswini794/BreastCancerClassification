@@ -1,0 +1,35 @@
+Image: d:/fyp/01_Radiological_Images\09_Thatekare_camp_20-11-2024\RADHAMMA PRAKASH 48Y\1.2.392.200036.9125.9.0.254224428.4218269827.4270785323.jpg
+
+PRIMARY CLASSIFICATION: MALIGNANT
+
+CONFIDENCE SCORE: 85%
+
+BI-RADS CATEGORY: 5
+
+IMAGE QUALITY: Good
+
+KEY FINDINGS:
+1. Clustered fine high-density foci (probable microcalcifications) (location: around pixel (128,493) in resized image)
+2. Mass-like region area ~5037 px (irregular/spiculated-like) (location: around pixel (128,493) in resized image)
+3. Mass-like region area ~379 px (irregular/spiculated-like) (location: around pixel (128,493) in resized image)
+4. Mass-like region area ~23065 px (irregular/spiculated-like) (location: around pixel (128,493) in resized image)
+5. Mass-like region area ~724 px (rounded/well-circumscribed) (location: around pixel (128,493) in resized image)
+6. Mass-like region area ~3048 px (irregular/spiculated-like) (location: around pixel (128,493) in resized image)
+7. Mass-like region area ~365 px (rounded/well-circumscribed) (location: around pixel (128,493) in resized image)
+8. Mass-like region area ~213 px (rounded/well-circumscribed) (location: around pixel (128,493) in resized image)
+
+ANALYSIS REASONING:
+The algorithm used breast masking, bright-spot detection, and region morphology heuristics to evaluate masses and calcifications.
+
+DIFFERENTIAL CONSIDERATIONS:
+Benign calcifications, fat necrosis, postoperative scarring; malignant features favored if clustered fine calcifications or highly irregular/spiculated masses are present.
+
+CLINICAL RECOMMENDATION:
+- Urgent radiologist/clinician consultation
+- Diagnostic ultrasound recommended
+- Biopsy consideration
+
+LIMITATIONS & CAVEATS:
+Automated heuristic analysis only; image resizing and lack of clinical priors reduce reliability. Radiologist confirmation required.
+
+RADIOLOGIST REVIEW REQUIRED: YES

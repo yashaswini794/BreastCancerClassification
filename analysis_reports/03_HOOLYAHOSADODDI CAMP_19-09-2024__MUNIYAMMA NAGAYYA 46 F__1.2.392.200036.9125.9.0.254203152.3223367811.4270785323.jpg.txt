@@ -1,0 +1,43 @@
+Image: d:/fyp/01_Radiological_Images\03_HOOLYAHOSADODDI CAMP_19-09-2024\MUNIYAMMA NAGAYYA 46 F\1.2.392.200036.9125.9.0.254203152.3223367811.4270785323.jpg
+
+PRIMARY CLASSIFICATION: MALIGNANT
+
+CONFIDENCE SCORE: 85%
+
+BI-RADS CATEGORY: 5
+
+IMAGE QUALITY: Good
+
+KEY FINDINGS:
+1. Clustered fine high-density foci (probable microcalcifications) (location: around pixel (625,603) in resized image)
+2. Mass-like region area ~6385 px (irregular/spiculated-like) (location: around pixel (625,603) in resized image)
+3. Mass-like region area ~751 px (irregular/spiculated-like) (location: around pixel (625,603) in resized image)
+4. Mass-like region area ~387 px (rounded/well-circumscribed) (location: around pixel (625,603) in resized image)
+5. Mass-like region area ~18045 px (irregular/spiculated-like) (location: around pixel (625,603) in resized image)
+6. Mass-like region area ~501 px (irregular/spiculated-like) (location: around pixel (625,603) in resized image)
+7. Mass-like region area ~6787 px (irregular/spiculated-like) (location: around pixel (625,603) in resized image)
+8. Mass-like region area ~307 px (rounded/well-circumscribed) (location: around pixel (625,603) in resized image)
+9. Mass-like region area ~266 px (rounded/well-circumscribed) (location: around pixel (625,603) in resized image)
+10. Mass-like region area ~272 px (rounded/well-circumscribed) (location: around pixel (625,603) in resized image)
+11. Mass-like region area ~595 px (irregular/spiculated-like) (location: around pixel (625,603) in resized image)
+12. Mass-like region area ~304 px (rounded/well-circumscribed) (location: around pixel (625,603) in resized image)
+13. Mass-like region area ~1586 px (irregular/spiculated-like) (location: around pixel (625,603) in resized image)
+14. Mass-like region area ~222 px (rounded/well-circumscribed) (location: around pixel (625,603) in resized image)
+15. Mass-like region area ~230 px (rounded/well-circumscribed) (location: around pixel (625,603) in resized image)
+16. Mass-like region area ~280 px (rounded/well-circumscribed) (location: around pixel (625,603) in resized image)
+
+ANALYSIS REASONING:
+The algorithm used breast masking, bright-spot detection, and region morphology heuristics to evaluate masses and calcifications.
+
+DIFFERENTIAL CONSIDERATIONS:
+Benign calcifications, fat necrosis, postoperative scarring; malignant features favored if clustered fine calcifications or highly irregular/spiculated masses are present.
+
+CLINICAL RECOMMENDATION:
+- Urgent radiologist/clinician consultation
+- Diagnostic ultrasound recommended
+- Biopsy consideration
+
+LIMITATIONS & CAVEATS:
+Automated heuristic analysis only; image resizing and lack of clinical priors reduce reliability. Radiologist confirmation required.
+
+RADIOLOGIST REVIEW REQUIRED: YES

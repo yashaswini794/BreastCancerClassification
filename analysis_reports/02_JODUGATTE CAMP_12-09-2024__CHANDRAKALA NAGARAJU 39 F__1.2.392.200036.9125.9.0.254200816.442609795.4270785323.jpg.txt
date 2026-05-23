@@ -1,0 +1,30 @@
+Image: d:/fyp/01_Radiological_Images\02_JODUGATTE CAMP_12-09-2024\CHANDRAKALA NAGARAJU 39 F\1.2.392.200036.9125.9.0.254200816.442609795.4270785323.jpg
+
+PRIMARY CLASSIFICATION: MALIGNANT
+
+CONFIDENCE SCORE: 85%
+
+BI-RADS CATEGORY: 5
+
+IMAGE QUALITY: Good
+
+KEY FINDINGS:
+1. Mass-like region area ~30038 px (irregular/spiculated-like) (location: around pixel (105,421) in resized image)
+2. Mass-like region area ~592 px (rounded/well-circumscribed) (location: around pixel (105,421) in resized image)
+3. Mass-like region area ~627 px (irregular/spiculated-like) (location: around pixel (105,421) in resized image)
+
+ANALYSIS REASONING:
+The algorithm used breast masking, bright-spot detection, and region morphology heuristics to evaluate masses and calcifications.
+
+DIFFERENTIAL CONSIDERATIONS:
+Benign calcifications, fat necrosis, postoperative scarring; malignant features favored if clustered fine calcifications or highly irregular/spiculated masses are present.
+
+CLINICAL RECOMMENDATION:
+- Urgent radiologist/clinician consultation
+- Diagnostic ultrasound recommended
+- Biopsy consideration
+
+LIMITATIONS & CAVEATS:
+Automated heuristic analysis only; image resizing and lack of clinical priors reduce reliability. Radiologist confirmation required.
+
+RADIOLOGIST REVIEW REQUIRED: YES

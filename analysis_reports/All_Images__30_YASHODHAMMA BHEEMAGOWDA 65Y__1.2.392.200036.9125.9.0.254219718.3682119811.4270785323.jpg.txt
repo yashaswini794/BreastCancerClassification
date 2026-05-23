@@ -1,0 +1,41 @@
+Image: d:/fyp/01_Radiological_Images\All_Images\30_YASHODHAMMA BHEEMAGOWDA 65Y\1.2.392.200036.9125.9.0.254219718.3682119811.4270785323.jpg
+
+PRIMARY CLASSIFICATION: MALIGNANT
+
+CONFIDENCE SCORE: 85%
+
+BI-RADS CATEGORY: 5
+
+IMAGE QUALITY: Good
+
+KEY FINDINGS:
+1. Clustered fine high-density foci (probable microcalcifications) (location: around pixel (648,537) in resized image)
+2. Mass-like region area ~12586 px (irregular/spiculated-like) (location: around pixel (648,537) in resized image)
+3. Mass-like region area ~294 px (rounded/well-circumscribed) (location: around pixel (648,537) in resized image)
+4. Mass-like region area ~769 px (rounded/well-circumscribed) (location: around pixel (648,537) in resized image)
+5. Mass-like region area ~512 px (rounded/well-circumscribed) (location: around pixel (648,537) in resized image)
+6. Mass-like region area ~344 px (rounded/well-circumscribed) (location: around pixel (648,537) in resized image)
+7. Mass-like region area ~537 px (irregular/spiculated-like) (location: around pixel (648,537) in resized image)
+8. Mass-like region area ~4665 px (irregular/spiculated-like) (location: around pixel (648,537) in resized image)
+9. Mass-like region area ~1089 px (rounded/well-circumscribed) (location: around pixel (648,537) in resized image)
+10. Mass-like region area ~1753 px (irregular/spiculated-like) (location: around pixel (648,537) in resized image)
+11. Mass-like region area ~253 px (rounded/well-circumscribed) (location: around pixel (648,537) in resized image)
+12. Mass-like region area ~376 px (rounded/well-circumscribed) (location: around pixel (648,537) in resized image)
+13. Mass-like region area ~988 px (irregular/spiculated-like) (location: around pixel (648,537) in resized image)
+14. Mass-like region area ~523 px (rounded/well-circumscribed) (location: around pixel (648,537) in resized image)
+
+ANALYSIS REASONING:
+The algorithm used breast masking, bright-spot detection, and region morphology heuristics to evaluate masses and calcifications.
+
+DIFFERENTIAL CONSIDERATIONS:
+Benign calcifications, fat necrosis, postoperative scarring; malignant features favored if clustered fine calcifications or highly irregular/spiculated masses are present.
+
+CLINICAL RECOMMENDATION:
+- Urgent radiologist/clinician consultation
+- Diagnostic ultrasound recommended
+- Biopsy consideration
+
+LIMITATIONS & CAVEATS:
+Automated heuristic analysis only; image resizing and lack of clinical priors reduce reliability. Radiologist confirmation required.
+
+RADIOLOGIST REVIEW REQUIRED: YES

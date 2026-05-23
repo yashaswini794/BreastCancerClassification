@@ -1,0 +1,52 @@
+Image: d:/fyp/01_Radiological_Images\06_Bhadrapura_04-10-2024\07_BHANUMATHI BHADRA 38 F\1.2.392.200036.9125.9.0.254208545.4162564227.4270785323.jpg
+
+PRIMARY CLASSIFICATION: MALIGNANT
+
+CONFIDENCE SCORE: 85%
+
+BI-RADS CATEGORY: 5
+
+IMAGE QUALITY: Good
+
+KEY FINDINGS:
+1. Clustered fine high-density foci (probable microcalcifications) (location: around pixel (597,531) in resized image)
+2. Mass-like region area ~829 px (rounded/well-circumscribed) (location: around pixel (597,531) in resized image)
+3. Mass-like region area ~263 px (rounded/well-circumscribed) (location: around pixel (597,531) in resized image)
+4. Mass-like region area ~3162 px (irregular/spiculated-like) (location: around pixel (597,531) in resized image)
+5. Mass-like region area ~674 px (rounded/well-circumscribed) (location: around pixel (597,531) in resized image)
+6. Mass-like region area ~385 px (rounded/well-circumscribed) (location: around pixel (597,531) in resized image)
+7. Mass-like region area ~16324 px (irregular/spiculated-like) (location: around pixel (597,531) in resized image)
+8. Mass-like region area ~285 px (rounded/well-circumscribed) (location: around pixel (597,531) in resized image)
+9. Mass-like region area ~649 px (irregular/spiculated-like) (location: around pixel (597,531) in resized image)
+10. Mass-like region area ~547 px (rounded/well-circumscribed) (location: around pixel (597,531) in resized image)
+11. Mass-like region area ~230 px (rounded/well-circumscribed) (location: around pixel (597,531) in resized image)
+12. Mass-like region area ~213 px (rounded/well-circumscribed) (location: around pixel (597,531) in resized image)
+13. Mass-like region area ~376 px (rounded/well-circumscribed) (location: around pixel (597,531) in resized image)
+14. Mass-like region area ~271 px (rounded/well-circumscribed) (location: around pixel (597,531) in resized image)
+15. Mass-like region area ~1753 px (rounded/well-circumscribed) (location: around pixel (597,531) in resized image)
+16. Mass-like region area ~760 px (irregular/spiculated-like) (location: around pixel (597,531) in resized image)
+17. Mass-like region area ~389 px (irregular/spiculated-like) (location: around pixel (597,531) in resized image)
+18. Mass-like region area ~588 px (rounded/well-circumscribed) (location: around pixel (597,531) in resized image)
+19. Mass-like region area ~1908 px (irregular/spiculated-like) (location: around pixel (597,531) in resized image)
+20. Mass-like region area ~237 px (rounded/well-circumscribed) (location: around pixel (597,531) in resized image)
+21. Mass-like region area ~241 px (rounded/well-circumscribed) (location: around pixel (597,531) in resized image)
+22. Mass-like region area ~319 px (rounded/well-circumscribed) (location: around pixel (597,531) in resized image)
+23. Mass-like region area ~253 px (rounded/well-circumscribed) (location: around pixel (597,531) in resized image)
+24. Mass-like region area ~1202 px (irregular/spiculated-like) (location: around pixel (597,531) in resized image)
+25. Mass-like region area ~826 px (irregular/spiculated-like) (location: around pixel (597,531) in resized image)
+
+ANALYSIS REASONING:
+The algorithm used breast masking, bright-spot detection, and region morphology heuristics to evaluate masses and calcifications.
+
+DIFFERENTIAL CONSIDERATIONS:
+Benign calcifications, fat necrosis, postoperative scarring; malignant features favored if clustered fine calcifications or highly irregular/spiculated masses are present.
+
+CLINICAL RECOMMENDATION:
+- Urgent radiologist/clinician consultation
+- Diagnostic ultrasound recommended
+- Biopsy consideration
+
+LIMITATIONS & CAVEATS:
+Automated heuristic analysis only; image resizing and lack of clinical priors reduce reliability. Radiologist confirmation required.
+
+RADIOLOGIST REVIEW REQUIRED: YES

@@ -1,0 +1,57 @@
+Image: d:/fyp/01_Radiological_Images\09_Thatekare_camp_20-11-2024\INDRAMMA CHIKKANNA 60Y\1.2.392.200036.9125.9.0.254224397.117944451.4270785323.jpg
+
+PRIMARY CLASSIFICATION: MALIGNANT
+
+CONFIDENCE SCORE: 85%
+
+BI-RADS CATEGORY: 5
+
+IMAGE QUALITY: Good
+
+KEY FINDINGS:
+1. Mass-like region area ~381 px (rounded/well-circumscribed) (location: around pixel (550,509) in resized image)
+2. Mass-like region area ~314 px (rounded/well-circumscribed) (location: around pixel (550,509) in resized image)
+3. Mass-like region area ~366 px (irregular/spiculated-like) (location: around pixel (550,509) in resized image)
+4. Mass-like region area ~275 px (irregular/spiculated-like) (location: around pixel (550,509) in resized image)
+5. Mass-like region area ~680 px (irregular/spiculated-like) (location: around pixel (550,509) in resized image)
+6. Mass-like region area ~202 px (rounded/well-circumscribed) (location: around pixel (550,509) in resized image)
+7. Mass-like region area ~412 px (irregular/spiculated-like) (location: around pixel (550,509) in resized image)
+8. Mass-like region area ~252 px (rounded/well-circumscribed) (location: around pixel (550,509) in resized image)
+9. Mass-like region area ~1425 px (irregular/spiculated-like) (location: around pixel (550,509) in resized image)
+10. Mass-like region area ~268 px (rounded/well-circumscribed) (location: around pixel (550,509) in resized image)
+11. Mass-like region area ~1418 px (irregular/spiculated-like) (location: around pixel (550,509) in resized image)
+12. Mass-like region area ~239 px (rounded/well-circumscribed) (location: around pixel (550,509) in resized image)
+13. Mass-like region area ~721 px (irregular/spiculated-like) (location: around pixel (550,509) in resized image)
+14. Mass-like region area ~755 px (irregular/spiculated-like) (location: around pixel (550,509) in resized image)
+15. Mass-like region area ~310 px (rounded/well-circumscribed) (location: around pixel (550,509) in resized image)
+16. Mass-like region area ~365 px (irregular/spiculated-like) (location: around pixel (550,509) in resized image)
+17. Mass-like region area ~212 px (rounded/well-circumscribed) (location: around pixel (550,509) in resized image)
+18. Mass-like region area ~416 px (rounded/well-circumscribed) (location: around pixel (550,509) in resized image)
+19. Mass-like region area ~3639 px (irregular/spiculated-like) (location: around pixel (550,509) in resized image)
+20. Mass-like region area ~694 px (rounded/well-circumscribed) (location: around pixel (550,509) in resized image)
+21. Mass-like region area ~257 px (rounded/well-circumscribed) (location: around pixel (550,509) in resized image)
+22. Mass-like region area ~251 px (rounded/well-circumscribed) (location: around pixel (550,509) in resized image)
+23. Mass-like region area ~265 px (irregular/spiculated-like) (location: around pixel (550,509) in resized image)
+24. Mass-like region area ~254 px (rounded/well-circumscribed) (location: around pixel (550,509) in resized image)
+25. Mass-like region area ~758 px (irregular/spiculated-like) (location: around pixel (550,509) in resized image)
+26. Mass-like region area ~240 px (rounded/well-circumscribed) (location: around pixel (550,509) in resized image)
+27. Mass-like region area ~759 px (irregular/spiculated-like) (location: around pixel (550,509) in resized image)
+28. Mass-like region area ~271 px (rounded/well-circumscribed) (location: around pixel (550,509) in resized image)
+29. Mass-like region area ~716 px (irregular/spiculated-like) (location: around pixel (550,509) in resized image)
+30. Mass-like region area ~366 px (rounded/well-circumscribed) (location: around pixel (550,509) in resized image)
+
+ANALYSIS REASONING:
+The algorithm used breast masking, bright-spot detection, and region morphology heuristics to evaluate masses and calcifications.
+
+DIFFERENTIAL CONSIDERATIONS:
+Benign calcifications, fat necrosis, postoperative scarring; malignant features favored if clustered fine calcifications or highly irregular/spiculated masses are present.
+
+CLINICAL RECOMMENDATION:
+- Urgent radiologist/clinician consultation
+- Diagnostic ultrasound recommended
+- Biopsy consideration
+
+LIMITATIONS & CAVEATS:
+Automated heuristic analysis only; image resizing and lack of clinical priors reduce reliability. Radiologist confirmation required.
+
+RADIOLOGIST REVIEW REQUIRED: YES

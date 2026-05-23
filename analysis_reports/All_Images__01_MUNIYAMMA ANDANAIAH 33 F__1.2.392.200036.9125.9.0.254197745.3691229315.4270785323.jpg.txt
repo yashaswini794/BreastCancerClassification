@@ -1,0 +1,26 @@
+Image: d:/fyp/01_Radiological_Images\All_Images\01_MUNIYAMMA ANDANAIAH 33 F\1.2.392.200036.9125.9.0.254197745.3691229315.4270785323.jpg
+
+PRIMARY CLASSIFICATION: NORMAL
+
+CONFIDENCE SCORE: 80%
+
+BI-RADS CATEGORY: 1
+
+IMAGE QUALITY: Good
+
+KEY FINDINGS:
+1. No discrete masses or suspicious calcification clusters detected (location: around pixel (389,535) in resized image)
+
+ANALYSIS REASONING:
+The algorithm used breast masking, bright-spot detection, and region morphology heuristics to evaluate masses and calcifications.
+
+DIFFERENTIAL CONSIDERATIONS:
+Benign calcifications, fat necrosis, postoperative scarring; malignant features favored if clustered fine calcifications or highly irregular/spiculated masses are present.
+
+CLINICAL RECOMMENDATION:
+- Routine screening follow-up
+
+LIMITATIONS & CAVEATS:
+Automated heuristic analysis only; image resizing and lack of clinical priors reduce reliability. Radiologist confirmation required.
+
+RADIOLOGIST REVIEW REQUIRED: NO

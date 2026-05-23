@@ -1,0 +1,54 @@
+Image: d:/fyp/01_Radiological_Images\02_JODUGATTE CAMP_12-09-2024\CHANDRAKALA HANUMAIAH 58 F\1.2.392.200036.9125.9.0.254200837.1015394435.4270785323.jpg
+
+PRIMARY CLASSIFICATION: MALIGNANT
+
+CONFIDENCE SCORE: 85%
+
+BI-RADS CATEGORY: 5
+
+IMAGE QUALITY: Good
+
+KEY FINDINGS:
+1. Mass-like region area ~2092 px (irregular/spiculated-like) (location: around pixel (570,512) in resized image)
+2. Mass-like region area ~6568 px (irregular/spiculated-like) (location: around pixel (570,512) in resized image)
+3. Mass-like region area ~356 px (rounded/well-circumscribed) (location: around pixel (570,512) in resized image)
+4. Mass-like region area ~1558 px (irregular/spiculated-like) (location: around pixel (570,512) in resized image)
+5. Mass-like region area ~867 px (irregular/spiculated-like) (location: around pixel (570,512) in resized image)
+6. Mass-like region area ~219 px (rounded/well-circumscribed) (location: around pixel (570,512) in resized image)
+7. Mass-like region area ~383 px (rounded/well-circumscribed) (location: around pixel (570,512) in resized image)
+8. Mass-like region area ~10311 px (irregular/spiculated-like) (location: around pixel (570,512) in resized image)
+9. Mass-like region area ~899 px (irregular/spiculated-like) (location: around pixel (570,512) in resized image)
+10. Mass-like region area ~343 px (rounded/well-circumscribed) (location: around pixel (570,512) in resized image)
+11. Mass-like region area ~220 px (rounded/well-circumscribed) (location: around pixel (570,512) in resized image)
+12. Mass-like region area ~350 px (rounded/well-circumscribed) (location: around pixel (570,512) in resized image)
+13. Mass-like region area ~1853 px (irregular/spiculated-like) (location: around pixel (570,512) in resized image)
+14. Mass-like region area ~2236 px (irregular/spiculated-like) (location: around pixel (570,512) in resized image)
+15. Mass-like region area ~252 px (rounded/well-circumscribed) (location: around pixel (570,512) in resized image)
+16. Mass-like region area ~327 px (rounded/well-circumscribed) (location: around pixel (570,512) in resized image)
+17. Mass-like region area ~762 px (irregular/spiculated-like) (location: around pixel (570,512) in resized image)
+18. Mass-like region area ~342 px (irregular/spiculated-like) (location: around pixel (570,512) in resized image)
+19. Mass-like region area ~472 px (rounded/well-circumscribed) (location: around pixel (570,512) in resized image)
+20. Mass-like region area ~3009 px (irregular/spiculated-like) (location: around pixel (570,512) in resized image)
+21. Mass-like region area ~307 px (irregular/spiculated-like) (location: around pixel (570,512) in resized image)
+22. Mass-like region area ~1331 px (irregular/spiculated-like) (location: around pixel (570,512) in resized image)
+23. Mass-like region area ~3003 px (irregular/spiculated-like) (location: around pixel (570,512) in resized image)
+24. Mass-like region area ~264 px (rounded/well-circumscribed) (location: around pixel (570,512) in resized image)
+25. Mass-like region area ~917 px (irregular/spiculated-like) (location: around pixel (570,512) in resized image)
+26. Mass-like region area ~1473 px (irregular/spiculated-like) (location: around pixel (570,512) in resized image)
+27. Mass-like region area ~926 px (irregular/spiculated-like) (location: around pixel (570,512) in resized image)
+
+ANALYSIS REASONING:
+The algorithm used breast masking, bright-spot detection, and region morphology heuristics to evaluate masses and calcifications.
+
+DIFFERENTIAL CONSIDERATIONS:
+Benign calcifications, fat necrosis, postoperative scarring; malignant features favored if clustered fine calcifications or highly irregular/spiculated masses are present.
+
+CLINICAL RECOMMENDATION:
+- Urgent radiologist/clinician consultation
+- Diagnostic ultrasound recommended
+- Biopsy consideration
+
+LIMITATIONS & CAVEATS:
+Automated heuristic analysis only; image resizing and lack of clinical priors reduce reliability. Radiologist confirmation required.
+
+RADIOLOGIST REVIEW REQUIRED: YES

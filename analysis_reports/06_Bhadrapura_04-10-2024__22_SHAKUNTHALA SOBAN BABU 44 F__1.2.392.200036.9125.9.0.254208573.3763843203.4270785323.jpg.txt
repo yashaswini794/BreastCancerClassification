@@ -1,0 +1,39 @@
+Image: d:/fyp/01_Radiological_Images\06_Bhadrapura_04-10-2024\22_SHAKUNTHALA SOBAN BABU 44 F\1.2.392.200036.9125.9.0.254208573.3763843203.4270785323.jpg
+
+PRIMARY CLASSIFICATION: MALIGNANT
+
+CONFIDENCE SCORE: 85%
+
+BI-RADS CATEGORY: 5
+
+IMAGE QUALITY: Good
+
+KEY FINDINGS:
+1. Clustered fine high-density foci (probable microcalcifications) (location: around pixel (660,509) in resized image)
+2. Mass-like region area ~7554 px (irregular/spiculated-like) (location: around pixel (660,509) in resized image)
+3. Mass-like region area ~12562 px (irregular/spiculated-like) (location: around pixel (660,509) in resized image)
+4. Mass-like region area ~216 px (rounded/well-circumscribed) (location: around pixel (660,509) in resized image)
+5. Mass-like region area ~367 px (rounded/well-circumscribed) (location: around pixel (660,509) in resized image)
+6. Mass-like region area ~255 px (rounded/well-circumscribed) (location: around pixel (660,509) in resized image)
+7. Mass-like region area ~338 px (rounded/well-circumscribed) (location: around pixel (660,509) in resized image)
+8. Mass-like region area ~482 px (rounded/well-circumscribed) (location: around pixel (660,509) in resized image)
+9. Mass-like region area ~339 px (rounded/well-circumscribed) (location: around pixel (660,509) in resized image)
+10. Mass-like region area ~708 px (rounded/well-circumscribed) (location: around pixel (660,509) in resized image)
+11. Mass-like region area ~323 px (rounded/well-circumscribed) (location: around pixel (660,509) in resized image)
+12. Mass-like region area ~238 px (rounded/well-circumscribed) (location: around pixel (660,509) in resized image)
+
+ANALYSIS REASONING:
+The algorithm used breast masking, bright-spot detection, and region morphology heuristics to evaluate masses and calcifications.
+
+DIFFERENTIAL CONSIDERATIONS:
+Benign calcifications, fat necrosis, postoperative scarring; malignant features favored if clustered fine calcifications or highly irregular/spiculated masses are present.
+
+CLINICAL RECOMMENDATION:
+- Urgent radiologist/clinician consultation
+- Diagnostic ultrasound recommended
+- Biopsy consideration
+
+LIMITATIONS & CAVEATS:
+Automated heuristic analysis only; image resizing and lack of clinical priors reduce reliability. Radiologist confirmation required.
+
+RADIOLOGIST REVIEW REQUIRED: YES
